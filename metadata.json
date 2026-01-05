@@ -1,0 +1,5 @@
+{
+  "name": "ZenHabit - Visual Habit Orchestrator",
+  "description": "A high-performance habit tracker featuring a striking three-column visual reflection layout (Success, Progress, and Focus) with integrated Gemini AI for personalized habit coaching and behavioral analysis.",
+  "requestFramePermissions": []
+}
